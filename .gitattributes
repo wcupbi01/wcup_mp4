@@ -1,3 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_3_URSS.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_4_GALES.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_5_FRANCA_part1.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_5_FRANCA_part2.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_6_SUECIA_part1.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_6_SUECIA_part2.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_1_AUSTRIA.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_2_INGLATERRA.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_6_SUECIA_part3_campeao.mp4 filter=lfs diff=lfs merge=lfs -text
+1958_0_PREP.mp4 filter=lfs diff=lfs merge=lfs -text
